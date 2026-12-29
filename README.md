@@ -6,4 +6,4 @@ Computer engineering student at Başkent University, working on computer vision 
 - 💼 Previously: AI intern at HAVELSAN, software intern at SiSoft
 - 📫 [LinkedIn](https://www.linkedin.com/in/ege-izgi-483155300/)
 
-**Tools:** Python · PyTorch · OpenCV · NumPy
+**Tools:** Python  PyTorch  OpenCV  NumPy
